@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "29455715052",
+    "project_id": "gowri-cf5c0",
+    "storage_bucket": "gowri-cf5c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29455715052:android:60b6c0632ce4170867f3c9",
+        "android_client_info": {
+          "package_name": "com.example.module"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK65t0ZHXbwK7zLjuIfKcCx0q74OyGRSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
